@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    width: 100%;
+    height: 62px;
+    background-color: #C0392B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav{
+    width: 1100px;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+.nav h2{
+    color: white;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.body1{
+    height: 490px;
+    width: 100%;
+    margin-top: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.commnet{
+    flex-direction: column;
+    justify-content: center;
+}
+.star{
+    width: 1000px;
+    height: 370px;
+    display: flex;
+}
+.star img{
+    width: 475px;
+    height: 365px;
+}
+
+.body2{
+    width: 100%;
+    height: 448px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    flex-direction: column;
+}
+.body2 h2{
+    margin-bottom: 50px;
+    color: #C0392B;
+}
+.menu2{
+    display: flex;
+    gap: 30px;
+}
+
+.minhhoa img{
+    width: 298px;
+    height: 180px;
+    border-radius: 10px;
+}
+
+footer{
+    height: 78px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer div{
+    color: white;
+}
